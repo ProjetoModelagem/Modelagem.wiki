@@ -38,7 +38,7 @@
 
 **Função:** Autenticar usuários no sistema, permitindo acesso seguro às funcionalidades.
 
-**Atores:** Usuário (Cliente)
+**Atores:** Usuário
 
 **Pré-condição:** O usuário possui um cadastro previamente realizado no sistema.
 
@@ -73,13 +73,13 @@
 
 **Função:** Permitir que os usuários recuperem suas senhas esquecidas e alterem suas senhas atuais.
 
-**Atores:** Usuário (Cliente), Suporte Técnico
+**Atores:** Usuário, Suporte
 
 **Pré-condição:** O usuário deve estar autenticado para alterar a senha, mas não para recuperar.
 
 **Pós-condição:** A senha do usuário é recuperada ou alterada com sucesso.
 
-## Fluxo Principal (Recuperar Senha)
+## Fluxo Principal
 
 1. O usuário acessa a opção de "Esqueci minha senha".
 2. O usuário insere o e-mail associado à sua conta.
@@ -87,7 +87,7 @@
 4. O usuário segue o link no e-mail para redefinir sua senha.
 5. O sistema salva a nova senha.
 
-## Fluxo Principal (Alterar Senha)
+## Fluxo Principal
 
 1. O usuário acessa a opção de alteração de senha após login.
 2. O usuário insere a senha atual e a nova senha desejada.
