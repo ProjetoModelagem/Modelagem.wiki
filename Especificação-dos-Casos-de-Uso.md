@@ -1,4 +1,4 @@
-# Caso de Uso: Gerenciar Cadastro de Usuário
+# Gerenciar Cadastro de Usuário
 
 **Função:** Permitir que novos usuários se cadastrem no sistema e façam atualizações em seu perfil.
 
