@@ -204,3 +204,75 @@
 1. O sistema detecta uma falha na comunicação com a API da B3.
 2. O sistema tenta reenviar a informação ou notifica o administrador para intervenção manual.
 
+
+# Gerenciar Ordens de Venda (OV)
+
+**Função:** Permitir ao usuário realizar, modificar e cancelar ordens de venda de ações no sistema Home Broker.
+
+**Atores:** Usuário, Sistema Home Broker, API da B3
+
+**Pré-condição:** O usuário deve estar autenticado no sistema (login) e ter uma conta ativa. O sistema deve estar integrado com a API da B3.
+
+**Pós-condição:** A ordem de venda é enviada para a B3 e o usuário pode consultar o status da ordem.
+
+## Fluxo Principal
+
+1. O usuário acessa a interface de ordens de venda no Home Broker.
+2. O usuário insere os detalhes da ordem (ex: quantidade, tipo de ação, preço).
+3. O sistema valida os dados e envia a ordem para a API da B3.
+4. A API da B3 confirma o recebimento e o processamento da ordem.
+5. O sistema registra a ordem no histórico do usuário.
+
+## Fluxo Alternativo
+
+**A1: Modificar Ordem de Venda**
+
+1. O usuário seleciona uma ordem pendente e altera os detalhes antes do envio à B3.
+
+**A2: Cancelamento da Ordem de Venda**
+
+1. O usuário opta por cancelar uma ordem pendente.
+2. O sistema verifica se a ordem ainda não foi executada.
+3. O sistema envia a solicitação de cancelamento para a API da B3.
+
+## Fluxo de Exceção
+
+**E1: Falha na Conexão com a API da B3**
+
+1. O sistema não consegue estabelecer conexão com a API da B3.
+2. O usuário é notificado sobre o erro e a operação é cancelada.
+
+**E2: Dados Inválidos**
+
+1. O sistema detecta dados incorretos ou incompletos na ordem.
+2. O sistema exibe uma mensagem de erro e solicita correção ao usuário.
+
+# Consultar Ordens de Venda (OV)
+
+**Função:** Permitir ao usuário consultar o status e o histórico de suas ordens de venda.
+
+**Atores:** Usuário, Sistema Home Broker
+
+**Pré-condição:** O usuário deve estar autenticado e ter realizado ordens de venda previamente.
+
+**Pós-condição:** O usuário visualiza as informações detalhadas sobre suas ordens de venda.
+
+## Fluxo Principal
+
+1. O usuário acessa a seção de consultas no Home Broker.
+2. O usuário seleciona "Consultar Ordens de Venda".
+3. O sistema recupera os dados das ordens do usuário.
+4. O sistema exibe o status atual e o histórico das ordens de venda.
+
+## Fluxo Alternativo
+
+**A1: Filtro de Pesquisa**
+
+1. O usuário aplica filtros para visualizar ordens específicas (ex: por data, tipo de ação, status).
+
+## Fluxo de Exceção
+
+**E1: Nenhuma Ordem Encontrada**
+
+1. O sistema não encontra ordens correspondentes aos critérios de pesquisa do usuário.
+2. O sistema exibe uma mensagem informando que não foram encontradas ordens.
