@@ -87,13 +87,6 @@
 4. O usuário segue o link no e-mail para redefinir sua senha.
 5. O sistema salva a nova senha.
 
-## Fluxo Principal
-
-1. O usuário acessa a opção de alteração de senha após login.
-2. O usuário insere a senha atual e a nova senha desejada.
-3. O sistema valida as credenciais e a nova senha.
-4. O sistema salva a nova senha.
-
 ## Fluxo Alternativo
 
 **A1: Se a alteração for feita pelo Suporte Técnico:**
