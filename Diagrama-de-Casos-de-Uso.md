@@ -1,1 +1,1 @@
-![](https://github.com/ProjetoModelagem/Modelagem/Diagrama1.png)
+![](https://github.com/ProjetoModelagem/Modelagem/blob/main/Diagrama1.png)
