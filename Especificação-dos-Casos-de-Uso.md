@@ -276,3 +276,133 @@
 
 1. O sistema não encontra ordens correspondentes aos critérios de pesquisa do usuário.
 2. O sistema exibe uma mensagem informando que não foram encontradas ordens.
+
+# Visualizar e Gerenciar a Carteira de Ações
+
+**Função:** Permitir ao usuário visualizar e gerenciar suas ações, incluindo o valor atualizado com base nas cotações mais recentes.
+
+**Atores:** Usuário, Sistema Home Broker, API da B3
+
+**Pré-condição:** O usuário deve estar autenticado e possuir ações em sua carteira.
+
+**Pós-condição:** O usuário visualiza suas ações e os valores atualizados, podendo tomar decisões sobre a gestão da carteira.
+
+#### Fluxo Principal
+
+1. O usuário acessa a tela de visualização da carteira no Home Broker.
+2. O sistema recupera as informações da carteira do usuário.
+3. O sistema exibe as ações, juntamente com suas respectivas cotações e valores atualizados.
+
+#### Fluxo Alternativo
+
+**A1: Agrupar Ações na Carteira**
+
+1. O usuário opta por agrupar as ações por critério como setor ou tipo.
+2. O sistema organiza e exibe as ações de acordo com o critério selecionado.
+
+#### Fluxo de Exceção
+
+**E1: Falha na Recuperação de Dados**
+
+1. O sistema não consegue recuperar as informações da carteira.
+2. O sistema notifica o usuário e sugere tentar novamente mais tarde.
+
+
+# Vender e Comprar Ações
+
+**Função:** Permitir ao usuário enviar ordens de compra e venda diretamente da tela de visualização da carteira.
+
+**Atores:** Usuário, Sistema Home Broker, API da B3
+
+**Pré-condição:** O usuário deve estar autenticado e possuir uma conta ativa. O sistema deve estar integrado com a API da B3.
+
+**Pós-condição:** As ordens de compra ou venda são enviadas para a B3, e o usuário pode consultar o status.
+
+#### Fluxo Principal
+
+1. O usuário acessa a tela de visualização da carteira.
+2. O usuário seleciona uma ação para comprar ou vender.
+3. O sistema exibe as opções de compra ou venda.
+4. O usuário insere os detalhes da ordem (quantidade, tipo de ordem).
+5. O sistema valida os dados e envia a ordem para a API da B3.
+6. A API da B3 confirma o recebimento e o processamento da ordem.
+7. O sistema atualiza a carteira do usuário com base na operação.
+
+#### Fluxo Alternativo
+
+**A1: Modificação da Ordem**
+
+1. O usuário decide modificar uma ordem antes do envio.
+2. O sistema permite a alteração dos detalhes da ordem.
+3. O processo segue a partir do passo 5 do fluxo principal.
+
+#### Fluxo de Exceção
+
+**E1: Falha na Conexão com a API da B3**
+
+1. O sistema não consegue estabelecer conexão com a API da B3.
+2. O sistema notifica o usuário sobre o erro e cancela a operação.
+
+
+# Consultar Histórico de Transações
+
+**Função:** Permitir ao usuário revisar todas as operações de compra e venda realizadas com as ações de sua carteira.
+
+**Atores:** Usuário, Sistema Home Broker
+
+**Pré-condição:** O usuário deve estar autenticado e ter realizado transações anteriormente.
+
+**Pós-condição:** O usuário visualiza o histórico detalhado das transações.
+
+#### Fluxo Principal
+
+1. O usuário acessa a seção de histórico no Home Broker.
+2. O usuário seleciona "Consultar Histórico de Transações".
+3. O sistema recupera o histórico de transações da carteira do usuário.
+4. O sistema exibe as transações com detalhes, como data, tipo de operação, e valores envolvidos.
+
+#### Fluxo Alternativo
+
+**A1: Aplicar Filtros**
+
+1. O usuário opta por filtrar o histórico por data, tipo de operação, ou outras variáveis.
+2. O sistema exibe o histórico filtrado.
+
+#### Fluxo de Exceção
+
+**E1: Nenhuma Transação Encontrada**
+
+1. O sistema não encontra transações que correspondam aos critérios de pesquisa.
+2. O sistema informa ao usuário que não foram encontradas transações.
+
+
+# Simular Opções de Negócios
+
+**Função:** Oferecer uma interface de simulação onde o usuário pode praticar operações de compra e venda de ações sem realizar transações reais.
+
+**Atores:** Usuário, Sistema Home Broker
+
+**Pré-condição:** O usuário deve estar autenticado.
+
+**Pós-condição:** O usuário simula transações e recebe feedback sobre os resultados das operações simuladas.
+
+#### Fluxo Principal
+
+1. O usuário acessa a interface de simulação no Home Broker.
+2. O usuário escolhe ações para simular a compra ou venda.
+3. O sistema permite ao usuário inserir detalhes da ordem simulada.
+4. O sistema processa a simulação e exibe os resultados ao usuário.
+
+#### Fluxo Alternativo
+
+**A1: Revisão da Simulação**
+
+1. O usuário decide revisar ou modificar os detalhes da simulação.
+2. O sistema permite a alteração e recalcula os resultados.
+
+#### Fluxo de Exceção
+
+**E1: Falha na Simulação**
+
+1. O sistema detecta um erro no processamento da simulação.
+2. O sistema notifica o usuário sobre o erro e sugere tentar novamente.
