@@ -105,7 +105,7 @@
 
 **Função:** Permitir ao usuário realizar, modificar e cancelar ordens de compra de ações no sistema Home Broker.
 
-**Atores:** Usuário, Sistema Home Broker, API da B3
+**Atores:** Usuário
 
 **Pré-condição:** O usuário deve estar autenticado no sistema (login) e ter uma conta ativa. O sistema deve estar integrado com a API da B3.
 
@@ -148,7 +148,7 @@
 
 **Função:** Permitir ao usuário consultar o status e o histórico de suas ordens de compra.
 
-**Atores:** Usuário, Sistema Home Broker
+**Atores:** Usuário
 
 **Pré-condição:** O usuário deve estar autenticado e ter realizado ordens de compra previamente.
 
@@ -175,41 +175,11 @@
 2. O sistema exibe uma mensagem informando que não foram encontradas ordens.
 
 
-# Integração com a B3
-
-**Função:** Estabelecer e manter a comunicação entre o sistema Home Broker e a API da B3 para envio e consulta de ordens.
-
-**Atores:** Sistema Home Broker, API da B3
-
-**Pré-condição:** O sistema deve estar configurado e autenticado para se comunicar com a API da B3.
-
-**Pós-condição:** As ordens são enviadas e processadas pela B3, e o sistema recebe atualizações sobre o status das ordens.
-
-## Fluxo Principal
-
-1. O sistema Home Broker envia uma ordem de compra ou venda para a API da B3.
-2. A API da B3 processa a ordem e retorna o status para o sistema.
-3. O sistema Home Broker atualiza o status da ordem no perfil do usuário.
-
-## Fluxo Alternativo
-
-**A1: Sincronização de Dados**
-
-1. O sistema verifica e sincroniza o status das ordens entre o Home Broker e a B3.
-
-## Fluxo de Exceção
-
-**E1: Erro de Comunicação**
-
-1. O sistema detecta uma falha na comunicação com a API da B3.
-2. O sistema tenta reenviar a informação ou notifica o administrador para intervenção manual.
-
-
 # Gerenciar Ordens de Venda (OV)
 
 **Função:** Permitir ao usuário realizar, modificar e cancelar ordens de venda de ações no sistema Home Broker.
 
-**Atores:** Usuário, Sistema Home Broker, API da B3
+**Atores:** Usuário
 
 **Pré-condição:** O usuário deve estar autenticado no sistema (login) e ter uma conta ativa. O sistema deve estar integrado com a API da B3.
 
@@ -251,7 +221,7 @@
 
 **Função:** Permitir ao usuário consultar o status e o histórico de suas ordens de venda.
 
-**Atores:** Usuário, Sistema Home Broker
+**Atores:** Usuário
 
 **Pré-condição:** O usuário deve estar autenticado e ter realizado ordens de venda previamente.
 
@@ -281,7 +251,7 @@
 
 **Função:** Permitir ao usuário visualizar e gerenciar suas ações, incluindo o valor atualizado com base nas cotações mais recentes.
 
-**Atores:** Usuário, Sistema Home Broker, API da B3
+**Atores:** Usuário, API da B3
 
 **Pré-condição:** O usuário deve estar autenticado e possuir ações em sua carteira.
 
@@ -312,7 +282,7 @@
 
 **Função:** Permitir ao usuário enviar ordens de compra e venda diretamente da tela de visualização da carteira.
 
-**Atores:** Usuário, Sistema Home Broker, API da B3
+**Atores:** Usuário
 
 **Pré-condição:** O usuário deve estar autenticado e possuir uma conta ativa. O sistema deve estar integrado com a API da B3.
 
@@ -348,7 +318,7 @@
 
 **Função:** Permitir ao usuário revisar todas as operações de compra e venda realizadas com as ações de sua carteira.
 
-**Atores:** Usuário, Sistema Home Broker
+**Atores:** Usuário
 
 **Pré-condição:** O usuário deve estar autenticado e ter realizado transações anteriormente.
 
@@ -380,7 +350,7 @@
 
 **Função:** Oferecer uma interface de simulação onde o usuário pode praticar operações de compra e venda de ações sem realizar transações reais.
 
-**Atores:** Usuário, Sistema Home Broker
+**Atores:** Usuário
 
 **Pré-condição:** O usuário deve estar autenticado.
 
