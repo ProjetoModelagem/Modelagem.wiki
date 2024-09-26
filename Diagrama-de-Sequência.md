@@ -17,6 +17,6 @@
 ## Vender e Comprar Ações
 ![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaSeqVendComp.jpg)
 ## Consultar Histórico de Transação
-![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaSeqConsHist.jpg)
+![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaSeqHist.jpg)
 ## Simular Opções de Negócio
 ![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaSeqSimul.jpg)
