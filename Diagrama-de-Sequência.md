@@ -12,3 +12,11 @@
 ![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaSeqGerOV.jpg)
 ## Consultar Ordem de Venda (OV)
 ![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaSeqConsOV.jpg)
+## Visualizar e Gerenciar a Carteira de Ações
+![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaSeqVisGer.jpg)
+## Vender e Comprar Ações
+![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaSeqVendComp.jpg)
+## Consultar Histórico de Transação
+![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaSeqConsHist.jpg)
+## Simular Opções de Negócio
+![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaSeqSimul.jpg)
