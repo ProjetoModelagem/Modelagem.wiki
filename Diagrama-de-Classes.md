@@ -1,2 +1,2 @@
 # Diagrama
-![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaClasses.jpg)
+![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaClasses2.jpg)
