@@ -18,3 +18,5 @@
 ![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaDeAtvVendComp.jpg)
 # Diagrama Consultar Histórico de Transações
 ![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaDeAtvConsTrans.jpg)
+# Diagrama Simular Opções de Negócios
+![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaDeAtvSimul.jpg)
