@@ -3,7 +3,7 @@
 # Diagrama Autenticar Usuário
 ![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaDeAtvAutenticar.jpg)
 # Diagrama Recuperar e Alterar Credenciais
-![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaDeAtvRecuperar.jpg)
+![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaDeAtvRecup.jpg)
 # Diagrama Ordem de Compra (OC)
 ![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaDeAtvOC.jpg)
 # Diagrama Ordem de Venda (OV)
