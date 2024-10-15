@@ -8,3 +8,7 @@
 ![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaDeAtvOC.jpg)
 # Diagrama Ordem de Venda (OV)
 ![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaDeAtvOV.jpg)
+# Diagrama Consulta Ordens de Compra (OC)
+![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaDeAtvConsOC.jpg)
+# Diagrama Consulta Ordens de Venda (OV)
+![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaDeAtvConsOV.jpg)
