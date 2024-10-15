@@ -14,3 +14,5 @@
 ![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaDeAtvConsOV.jpg)
 # Diagrama Visualizar e Gerenciar a Carteira de Ações
 ![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaDeAtvVisGer.jpg)
+# Diagrama Vender e Comprar Ações
+![](https://github.com/ProjetoModelagem/Modelagem/blob/main/DiagramaDeAtvVendComp.jpg)
